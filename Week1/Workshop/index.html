@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sikai — Notes, Courses &amp; Resources for First-Year BSc CS Students</title>
+  <meta name="description" content="Sikai (Nepali for learning) provides Semester I BSc Computer Science lecture notes, module guides, past questions, video walkthroughs, and notices for students in Nepal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <a href="#intro" class="wordmark">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span class="wordmark-text">SIKAI</span>
+        </a>
+        <p class="brand-meta">SEM I · BSC CS (NEPAL)</p>
+        <p class="brand-tagline">Notes, courses and resources for first-year computing students.</p>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle primary navigation">
+      <label for="nav-toggle" class="nav-toggle-btn">Menu</label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#intro" class="is-active">Intro</a></li>
+          <li><a href="#courses">01 / Courses</a></li>
+          <li><a href="#materials">02 / Materials</a></li>
+          <li><a href="#tutorials">03 / Tutorials</a></li>
+          <li><a href="#listen">04 / Listen</a></li>
+          <li><a href="#notices">05 / Notices</a></li>
+          <li><a href="#how-to-use">06 / How to Use</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-shell">
+    <main id="main-content" class="site-main">
+      <!-- HERO / INTRO -->
+      <section id="intro" class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="section-marker">INDEX // SEMESTER I</p>
+          <h1 id="hero-title">First-year BSc CS notes, <span class="red-underline">organized</span> like an exam sheet.</h1>
+          <p class="hero-summary">
+            Sikai collects verified lecture handouts, past question sets, and starter code sheets for Semester I computing students in Nepal—kept plain, offline-friendly, and free of distractions.
+          </p>
+          <div class="hero-actions">
+            <a href="#courses" class="btn-primary">Browse 01 / Courses</a>
+            <span class="hero-note">6 CORE MODULES · UPDATED DEC 2026</span>
+          </div>
+        </div>
+        <div class="media-frame media-frame--hero">
+          <img
+            src="media/images/hero.jpg"
+            alt="First-year computing student desk with handwritten C# loop trace notes, printed lab sheet, and black pen"
+            width="1200"
+            height="800">
+        </div>
+      </section>
+
+      <!-- 01 / FEATURED COURSES -->
+      <section id="courses" class="content-section" aria-labelledby="courses-heading">
+        <div class="section-header">
+          <h2 id="courses-heading"><span class="section-num">01 /</span> Featured Courses</h2>
+          <p class="section-lead">Semester I core modules mapped to lab practicals and 3-hour theory papers.</p>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card course-card--featured">
+            <div class="media-frame media-frame--course-wide">
+              <img
+                src="media/images/course-1.jpg"
+                alt="Laptop screen displaying a beginner C# console program next to a hand-drawn variable trace table"
+                width="1200"
+                height="675"
+                loading="lazy">
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS101</span>
+                <span class="meta-pill">CORE LAB</span>
+              </div>
+              <h3>Programming Fundamentals with C#</h3>
+              <p>Variables, control flow, methods, arrays, and console debugging in .NET. Includes weekly lab sheets and dry-run trace exercises for closed-book exams.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Sem I</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>12 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS101 topics">
+                <li>Loops</li>
+                <li>Methods</li>
+                <li>Arrays</li>
+                <li>Dry Run</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="media-frame media-frame--course">
+              <img
+                src="media/images/course-2.jpg"
+                alt="Printed HTML5 document tree sketch alongside CSS box-model margin and padding measurements"
+                width="800"
+                height="500"
+                loading="lazy">
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS102</span>
+              </div>
+              <h3>Web Basics with HTML and CSS</h3>
+              <p>Semantic document structure, CSS box model, Flexbox, Grid, and responsive layouts built from scratch without frameworks.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Sem I</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>10 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS102 topics">
+                <li>HTML5</li>
+                <li>Flexbox</li>
+                <li>Grid</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="media-frame media-frame--course">
+              <img
+                src="media/images/course-3.jpg"
+                alt="Hand-drawn entity-relationship diagram linking student, module, and enrollment database tables"
+                width="800"
+                height="500"
+                loading="lazy">
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS103</span>
+              </div>
+              <h3>Database Design</h3>
+              <p>Entity-relationship diagrams, primary and foreign keys, normalization through 3NF, and introductory SQL SELECT queries.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Sem I</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>8 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS103 topics">
+                <li>ERD</li>
+                <li>3NF</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="media-frame media-frame--course">
+              <img
+                src="media/images/course-4.jpg"
+                alt="Grid-ruled notebook page filled with propositional logic truth tables and Venn set diagrams"
+                width="800"
+                height="500"
+                loading="lazy">
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS104</span>
+              </div>
+              <h3>Discrete Mathematics</h3>
+              <p>Propositional logic, truth tables, set operations, relations, functions, and modular arithmetic proofs for computing.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Sem I</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>12 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS104 topics">
+                <li>Logic</li>
+                <li>Sets</li>
+                <li>Proofs</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-typographic-head">
+              <span class="typographic-kicker">MODULE SHEET</span>
+              <span class="typographic-code">CS105</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS105</span>
+              </div>
+              <h3>Computer Networks Basics</h3>
+              <p>OSI and TCP/IP layers, IPv4 subnetting drills, DNS lookup steps, and packet switching fundamentals.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Sem I</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>6 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS105 topics">
+                <li>TCP/IP</li>
+                <li>Subnetting</li>
+                <li>DNS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="course-card course-card--wide">
+            <div class="course-typographic-head course-typographic-head--wide">
+              <span class="typographic-kicker">FOUNDATION TRACK</span>
+              <span class="typographic-code">CS100</span>
+            </div>
+            <div class="course-body">
+              <div class="course-meta-row">
+                <span class="module-code">CS100</span>
+                <span class="meta-pill">EXAM PREP</span>
+              </div>
+              <h3>Study Skills &amp; Exam Technique</h3>
+              <p>Time allocation for 3-hour theory papers, tracing loops on paper without an IDE, and structuring concise technical answers for Nepali university marking schemes.</p>
+              <dl class="course-specs">
+                <div>
+                  <dt>Level</dt>
+                  <dd>Year 1 · Foundation</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>4 weeks</dd>
+                </div>
+              </dl>
+              <ul class="tag-group" aria-label="CS100 topics">
+                <li>Time Splits</li>
+                <li>Paper Trace</li>
+                <li>Past Keys</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 02 / STUDY MATERIALS -->
+      <section id="materials" class="content-section" aria-labelledby="materials-heading">
+        <div class="section-header">
+          <h2 id="materials-heading"><span class="section-num">02 /</span> Study Materials</h2>
+          <p class="section-lead">Downloadable lecture handouts, past question banks, and one-page exam cheat sheets.</p>
+        </div>
+
+        <div class="materials-layout">
+          <div class="materials-lists">
+            <div class="material-group">
+              <h3>Lecture Notes</h3>
+              <ul class="material-list">
+                <li class="material-item">
+                  <span class="material-title">CS101 Week 1–4: C# Syntax, Conditionals &amp; Loops</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">1.8 MB</span>
+                    <span class="meta-mono">CS101</span>
+                  </div>
+                </li>
+                <li class="material-item">
+                  <span class="material-title">CS102 Box Model, Flexbox &amp; CSS Grid Reference</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">940 KB</span>
+                    <span class="meta-mono">CS102</span>
+                  </div>
+                </li>
+                <li class="material-item">
+                  <span class="material-title">CS103 Normalization Worked Examples (1NF to 3NF)</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">1.2 MB</span>
+                    <span class="meta-mono">CS103</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="material-group">
+              <h3>Past Questions</h3>
+              <ul class="material-list">
+                <li class="material-item">
+                  <span class="material-title">2025 Semester I Model Paper — Programming &amp; Web</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">680 KB</span>
+                    <span class="meta-mono">MODEL</span>
+                  </div>
+                </li>
+                <li class="material-item">
+                  <span class="material-title">2024 Board Question Bank (CS101–CS104 Bundle)</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">ZIP</span>
+                    <span class="meta-mono">4.3 MB</span>
+                    <span class="meta-mono">ARCHIVE</span>
+                  </div>
+                </li>
+                <li class="material-item">
+                  <span class="material-title">2023 Discrete Math Marked Answer Key</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">1.1 MB</span>
+                    <span class="meta-mono">CS104</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="material-group">
+              <h3>Cheat Sheets</h3>
+              <ul class="material-list">
+                <li class="material-item">
+                  <span class="material-title">CLI &amp; Git Commands for Weekly Lab Submissions</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">TXT</span>
+                    <span class="meta-mono">14 KB</span>
+                    <span class="meta-mono">LAB</span>
+                  </div>
+                </li>
+                <li class="material-item">
+                  <span class="material-title">IPv4 Subnet Masks &amp; CIDR Quick Card</span>
+                  <div class="tag-group">
+                    <span class="meta-mono">PDF</span>
+                    <span class="meta-mono">420 KB</span>
+                    <span class="meta-mono">CS105</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <figure class="diagram-figure">
+            <div class="media-frame media-frame--diagram">
+              <img
+                src="media/images/figure-diagram.jpg"
+                alt="Hand-annotated three-step revision flowchart showing lecture notes, paper dry-run tracing, and lab verification"
+                width="900"
+                height="675"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>Fig 1.1</strong> — Weekly revision loop: read the printed lecture handout, hand-trace two past-paper problems on grid paper, then verify your output in lab.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 03 / VIDEO TUTORIALS -->
+      <section id="tutorials" class="content-section" aria-labelledby="tutorials-heading">
+        <div class="section-header">
+          <h2 id="tutorials-heading"><span class="section-num">03 /</span> Video Tutorials</h2>
+          <p class="section-lead">Short walkthroughs recorded for low-bandwidth playback and offline review.</p>
+        </div>
+
+        <article class="media-panel">
+          <h3>Tracing Nested C# Loops on Paper Before Coding</h3>
+          <div class="media-frame media-frame--video">
+            <video controls preload="metadata" poster="media/video/intro-poster.jpg">
+              <source src="media/video/intro.mp4" type="video/mp4">
+              Your browser cannot play embedded MP4 video. Open the local file
+              <a href="media/video/intro.mp4">media/video/intro.mp4</a> directly to watch the CS101 loop-tracing walkthrough.
+            </video>
+          </div>
+          <dl class="media-specs">
+            <div>
+              <dt>Module</dt>
+              <dd>CS101 · Week 3</dd>
+            </div>
+            <div>
+              <dt>Duration</dt>
+              <dd>08:42</dd>
+            </div>
+            <div>
+              <dt>Format</dt>
+              <dd>MP4 (H.264 · 18 MB)</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Dry-run trace tables for nested for-loops</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- 04 / LISTEN -->
+      <section id="listen" class="content-section" aria-labelledby="listen-heading">
+        <div class="section-header">
+          <h2 id="listen-heading"><span class="section-num">04 /</span> Listen</h2>
+          <p class="section-lead">Audio briefings you can listen to during your bus commute to campus.</p>
+        </div>
+
+        <article class="media-panel">
+          <h3>Semester I Orientation &amp; Weekly Routine</h3>
+          <div class="audio-wrapper">
+            <audio controls>
+              <source src="media/audio/welcome.mp3" type="audio/mpeg">
+              Your browser cannot play embedded MP3 audio. Open the local file
+              <a href="media/audio/welcome.mp3">media/audio/welcome.mp3</a> directly to listen to the Semester I orientation briefing.
+            </audio>
+          </div>
+          <div class="transcript-box">
+            <h4>Transcript Summary</h4>
+            <p>
+              This 3-minute briefing walks through how to organize a Semester I binder around module codes CS100–CS105, why spending 25 minutes tracing code on paper prevents syntax guesswork in exams, and when new lab sheets and model answer keys are posted each Sunday at 18:00 NPT.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 05 / NOTICES & DEADLINES -->
+      <section id="notices" class="content-section" aria-labelledby="notices-heading">
+        <div class="section-header">
+          <h2 id="notices-heading"><span class="section-num">05 /</span> Notices &amp; Deadlines</h2>
+          <p class="section-lead">Departmental cutoffs and lab reminders formatted as tear-off slips.</p>
+        </div>
+
+        <ul class="notice-list">
+          <li class="notice-slip">
+            <article class="notice-item">
+              <div class="notice-date-col">
+                <time datetime="2026-12-08" class="notice-date">2026-12-08</time>
+                <span class="notice-tag">DEADLINE</span>
+              </div>
+              <div class="notice-body">
+                <h3>CS102 Lab 01 Semantic Wireframe Submission</h3>
+                <p>Submit your validated <code>index.html</code> and <code>styles.css</code> archive to the lab portal before 17:00 NPT.</p>
+              </div>
+            </article>
+          </li>
+          <li class="notice-slip">
+            <article class="notice-item">
+              <div class="notice-date-col">
+                <time datetime="2026-12-14" class="notice-date">2026-12-14</time>
+                <span class="notice-tag">QUIZ</span>
+              </div>
+              <div class="notice-body">
+                <h3>CS101 Dry-Run Loop Quiz (Lab Room B)</h3>
+                <p>20-minute closed-book paper quiz covering <code>if/else</code> branching and <code>while</code> loop trace tables.</p>
+              </div>
+            </article>
+          </li>
+          <li class="notice-slip">
+            <article class="notice-item">
+              <div class="notice-date-col">
+                <time datetime="2026-12-22" class="notice-date">2026-12-22</time>
+                <span class="notice-tag">SCHEDULE</span>
+              </div>
+              <div class="notice-body">
+                <h3>Winter Mock Assessment Timetable Release</h3>
+                <p>Room allocations and seating roll numbers for the Semester I mock exam week will be pinned on the department board.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 06 / HOW TO USE SIKAI -->
+      <section id="how-to-use" class="content-section" aria-labelledby="how-to-use-heading">
+        <div class="section-header">
+          <h2 id="how-to-use-heading"><span class="section-num">06 /</span> How to Use Sikai</h2>
+          <p class="section-lead">A five-step weekly routine for first-year BSc CS students.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li>
+            <strong>Select your active module:</strong> Check <a href="#courses">01 / Courses</a> to confirm this week's syllabus topic and lab scope.
+          </li>
+          <li>
+            <strong>Download the printed pack:</strong> Grab the matching lecture PDF and one-page cheat sheet from <a href="#materials">02 / Study Materials</a> for offline study.
+          </li>
+          <li>
+            <strong>Review before lab:</strong> Watch the walkthrough in <a href="#tutorials">03 / Tutorials</a> or play the audio briefing in <a href="#listen">04 / Listen</a> before attending practicals.
+          </li>
+          <li>
+            <strong>Practice on paper first:</strong> Solve two past-paper questions by hand with a timer before checking the marked answer key.
+          </li>
+          <li>
+            <strong>Track cutoffs weekly:</strong> Check <a href="#notices">05 / Notices</a> and the sidebar deadline box every Monday morning so no lab submission slips.
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <!-- SIDEBAR / ASIDE -->
+    <aside class="sidebar" aria-label="Deadlines and secondary resources">
+      <div class="sidebar-grid">
+        <section class="aside-block" aria-labelledby="aside-deadlines">
+          <h2 id="aside-deadlines" class="aside-title">Upcoming Deadlines</h2>
+          <dl class="deadline-list">
+            <div class="deadline-row">
+              <dt><time datetime="2026-12-08">DEC 08</time></dt>
+              <dd>CS102 Lab 01 HTML/CSS upload (17:00)</dd>
+            </div>
+            <div class="deadline-row">
+              <dt><time datetime="2026-12-14">DEC 14</time></dt>
+              <dd>CS101 Dry-Run Quiz in Lab Room B</dd>
+            </div>
+            <div class="deadline-row">
+              <dt><time datetime="2026-12-22">DEC 22</time></dt>
+              <dd>Mock exam timetable published</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="aside-block" aria-labelledby="aside-quick-links">
+          <h2 id="aside-quick-links" class="aside-title">Quick Links</h2>
+          <ul class="aside-links">
+            <li><a href="#courses">Semester I Module List</a></li>
+            <li><a href="#materials">2024 Board Question Bank (ZIP)</a></li>
+            <li><a href="#tutorials">CS101 Loop Trace Video</a></li>
+            <li><a href="#notices">Submission Cutoffs</a></li>
+            <li><a href="#how-to-use">5-Step Study Routine</a></li>
+          </ul>
+        </section>
+
+        <section class="aside-block" aria-labelledby="aside-resource-week">
+          <h2 id="aside-resource-week" class="aside-title">Resource of the Week</h2>
+          <figure class="sidebar-resource">
+            <div class="media-frame media-frame--sidebar">
+              <img
+                src="media/images/sidebar.jpg"
+                alt="Printed one-page VS Code keyboard shortcuts and C# debugger reference card clipped to a notebook"
+                width="600"
+                height="450"
+                loading="lazy">
+            </div>
+            <figcaption>
+              <strong>VS Code &amp; C# Debugger Sheet:</strong> Printable 1-page reference for breakpoints, step-over keys, and terminal commands used in CS101 labs.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="aside-block" aria-labelledby="aside-external">
+          <h2 id="aside-external" class="aside-title">External Learning Links</h2>
+          <ul class="aside-links">
+            <li>
+              <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
+              <span class="link-note">HTML &amp; CSS specs</span>
+            </li>
+            <li>
+              <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a>
+              <span class="link-note">Syntax drills</span>
+            </li>
+            <li>
+              <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>
+              <span class="link-note">Guided exercises</span>
+            </li>
+            <li>
+              <a href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Khan Academy</a>
+              <span class="link-note">Discrete math &amp; logic</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark wordmark--footer">
+          <span class="wordmark-mark" aria-hidden="true"></span>
+          <span class="wordmark-text">SIKAI</span>
+        </span>
+        <p class="footer-copy">
+          First-year BSc Computer Science resource index · Kathmandu, Nepal · Built for Week 1 HTML &amp; CSS Workshop.
+        </p>
+      </div>
+
+      <div class="footer-groups">
+        <div class="footer-group">
+          <h3>Sections</h3>
+          <ul>
+            <li><a href="#intro">Intro</a></li>
+            <li><a href="#courses">01 / Courses</a></li>
+            <li><a href="#materials">02 / Materials</a></li>
+            <li><a href="#notices">05 / Notices</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3>Modules</h3>
+          <ul>
+            <li><a href="#courses">CS101 · C#</a></li>
+            <li><a href="#courses">CS102 · HTML/CSS</a></li>
+            <li><a href="#courses">CS103 · Database</a></li>
+            <li><a href="#courses">CS104 · Discrete Math</a></li>
+          </ul>
+        </div>
+        <div class="footer-group">
+          <h3>Reference</h3>
+          <ul>
+            <li><a href="#tutorials">03 / Video Lesson</a></li>
+            <li><a href="#listen">04 / Audio Briefing</a></li>
+            <li><a href="#how-to-use">06 / Study Routine</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
