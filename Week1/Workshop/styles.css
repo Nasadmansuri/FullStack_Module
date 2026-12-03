@@ -638,242 +638,188 @@ audio:focus-visible {
   font-size: 0.98rem;
 }
 
-/* Subject Cards (CSS GRID) */
-/* CSS GRID: grid-template-columns, gap */
+/* Module catalogue rows */
 .course-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-24);
-}
-
-.course-card {
-  background-color: var(--white);
-  border: var(--border);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-
-.course-card:focus-within {
-  outline: 3px solid var(--green);
-  outline-offset: 2px;
-}
-
-.card-tile {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border-bottom: var(--border);
-  padding: var(--space-16);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-start;
-}
-
-.card-tile--yellow {
-  background-color: var(--yellow);
-}
-
-.card-tile--mint {
-  background-color: var(--mint);
-}
-
-.card-tile--white {
-  background-color: var(--white);
-}
-
-.tile-chip {
-  position: relative;
-  z-index: 2;
-  display: inline-flex;
-  align-items: center;
-  padding: var(--space-4) var(--space-16);
-  border: var(--border);
-  border-radius: 8px;
-  background-color: var(--white);
-  font-size: 0.875rem;
-  font-weight: 700;
-}
-
-.tile-symbol {
-  position: relative;
-  z-index: 0;
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 600;
-  line-height: 1;
-  color: var(--ink);
-}
-
-.card-tile img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 1;
-  color: transparent;
-}
-
-.course-body {
-  padding: var(--space-24);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-16);
-  flex-grow: 1;
-  min-height: 25rem;
-}
-
-.course-body h4 {
-  font-size: var(--text-h3);
-  line-height: 1.2;
-}
-
-.no-wrap {
-  white-space: nowrap;
 }
 
 .semester-heading {
   grid-column: 1 / -1;
-  padding-bottom: var(--space-8);
+  padding: var(--space-16) 0 var(--space-8);
   border-bottom: 1px solid var(--ink);
 }
 
-.course-note {
-  font-size: 0.92rem;
-  font-weight: 500;
+.module-row {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+  align-items: start;
+  padding: var(--space-24) var(--space-8);
+  border-bottom: 1px solid var(--ink);
 }
 
-.course-specs {
+.module-code {
+  color: var(--green);
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.module-info {
+  min-width: 0;
+}
+
+.module-info h4 {
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.module-no-break {
+  white-space: nowrap;
+}
+
+.module-short-form {
+  margin-top: var(--space-8);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.module-weeks {
+  margin-top: var(--space-4);
+  color: rgba(18, 18, 18, 0.65);
+  font-size: 14px;
+}
+
+.module-actions,
+.module-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-24);
-  padding-top: var(--space-8);
-  border-top: 1px solid rgba(18, 18, 18, 0.15);
-}
-
-.course-specs div {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.course-specs dt {
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.course-specs dd {
-  margin: 0;
-  font-weight: 500;
-}
-
-/* Tag groups: FLEXBOX with flex-wrap + gap */
-.tag-group {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
   gap: var(--space-8);
 }
 
-.tag-group li {
-  font-size: 0.875rem;
-  font-weight: 500;
-  padding: var(--space-4) var(--space-16);
+.module-tags li {
+  padding: var(--space-4) var(--space-8);
   border: var(--border);
   border-radius: 8px;
-  background-color: var(--page);
+  font-size: 14px;
 }
 
-.meta-mono {
-  font-family: var(--font-mono);
-  font-size: 0.875rem;
-  font-weight: 500;
-  padding: var(--space-4) var(--space-16);
-  border: var(--border);
-  border-radius: 8px;
-  background-color: var(--mint);
-}
-
-.card-btn {
-  margin-top: auto;
+.module-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
   min-height: 44px;
   padding: var(--space-8) var(--space-16);
-  border: var(--border);
-  border-radius: var(--radius-pill);
-  background-color: var(--white);
-  color: var(--ink);
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--green);
+  color: var(--white);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   white-space: nowrap;
   text-decoration: none;
 }
 
-.card-btn:hover {
-  background-color: var(--green);
-  border-color: var(--green);
+.module-btn:hover {
+  background-color: var(--ink);
   color: var(--white);
 }
 
-/* Study Notes & Diagram */
-.materials-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-24);
+.module-btn:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
 }
 
-.materials-lists {
+.weekly-notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+}
+
+.semester-notes-group {
   display: flex;
   flex-direction: column;
   gap: var(--space-24);
 }
 
-.material-group {
-  background-color: var(--white);
+.notes-semester-heading {
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--ink);
+}
+
+.weekly-module {
+  min-width: 0;
+  scroll-margin-top: 88px;
+}
+
+.weekly-module h3 {
+  margin-bottom: var(--space-16);
+}
+
+.weekly-table {
+  width: 100%;
+  table-layout: fixed;
   border: var(--border);
   border-radius: var(--radius-md);
-  padding: var(--space-24);
+  border-spacing: 0;
+  overflow: hidden;
+  background-color: var(--white);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.material-group h3 {
-  padding-bottom: var(--space-8);
-  margin-bottom: var(--space-8);
-  border-bottom: var(--border);
+.weekly-table thead {
+  background-color: var(--mint);
 }
 
-.material-list {
-  display: flex;
-  flex-direction: column;
+.weekly-table th,
+.weekly-table td {
+  padding: 14px 16px;
+  border-right: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  text-align: left;
+  vertical-align: middle;
 }
 
-/* FLEXBOX: flex-direction, justify-content, align-items, gap, flex-wrap */
-.material-item {
-  padding: var(--space-16) 0;
-  border-bottom: 1px solid rgba(18, 18, 18, 0.15);
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-between;
+.weekly-table th {
+  font-weight: 700;
+}
+
+.weekly-table tr > :last-child {
+  border-right: 0;
+}
+
+.weekly-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.weekly-table tbody th {
+  white-space: nowrap;
+}
+
+.cell-empty {
+  color: rgba(18, 18, 18, 0.65);
+}
+
+.cell-link {
+  display: inline-flex;
   align-items: center;
   gap: var(--space-8);
+  padding: 3px 10px;
+  border: var(--border);
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
 }
 
-.material-item:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-
-.material-title {
+.pdf-chip {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   font-weight: 500;
 }
 
@@ -921,10 +867,6 @@ audio:focus-visible {
   height: 100%;
   object-fit: cover;
   background-color: var(--ink);
-}
-
-.media-frame--sidebar {
-  aspect-ratio: 4 / 3;
 }
 
 /* Video & Audio Panels */
@@ -1146,11 +1088,6 @@ audio:focus-visible {
   white-space: nowrap;
 }
 
-.sidebar-resource figcaption {
-  margin-top: var(--space-16);
-  font-size: 0.92rem;
-}
-
 /* =========================================================
    8. CTA BANNER & FOOTER
    ========================================================= */
@@ -1255,28 +1192,23 @@ audio:focus-visible {
 
 /* =========================================================
    9. MOTION & RESPONSIVE BREAKPOINTS (MOBILE-FIRST)
-   Responsive layout: 480px, 600px, 900px, 1000px and 1100px
+   Responsive layout: 480px, 600px, 700px, 900px, 1000px and 1100px
    ========================================================= */
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
   }
 
-  .course-card {
-    transition: transform 150ms ease;
+  .module-row {
+    transition: background-color 150ms ease;
   }
 
-  .course-card:hover {
-    transform: translateY(-3px);
+  .module-row:hover {
+    background-color: var(--mint);
   }
 }
 
 @media (min-width: 600px) {
-  /* CSS GRID: 2-column course grid on tablet */
-  .course-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .notice-item {
     flex-direction: row;
     align-items: center;
@@ -1304,6 +1236,24 @@ audio:focus-visible {
 }
 
 @media (min-width: 900px) {
+  .module-row {
+    grid-template-columns: 140px minmax(0, 1fr) auto;
+    gap: var(--space-24);
+    align-items: center;
+    padding: var(--space-24) 0;
+  }
+
+  .module-actions {
+    width: 238px;
+    max-width: 100%;
+    justify-content: flex-end;
+  }
+
+  .module-btn {
+    width: auto;
+    flex: 0 0 auto;
+  }
+
   .hero-inner {
     grid-template-columns: 1.15fr 0.85fr;
     gap: var(--space-48);
@@ -1388,19 +1338,6 @@ audio:focus-visible {
     align-self: start;
   }
 
-  /* CSS GRID: 3-column module grid */
-  .course-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .course-body h4.course-title--long {
-    font-size: 14px;
-  }
-
-  .materials-layout {
-    grid-template-columns: 1.2fr 0.8fr;
-  }
-
   .diagram-figure {
     position: sticky;
     top: 92px;
@@ -1472,10 +1409,6 @@ audio:focus-visible {
     font-size: clamp(28px, 8vw, 36px);
   }
 
-  .course-body h4.course-title--long {
-    font-size: 19px;
-  }
-
   .hero-title-line {
     white-space: nowrap;
   }
@@ -1488,5 +1421,77 @@ audio:focus-visible {
 
   .hero-text-link {
     padding-inline: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .weekly-table {
+    display: block;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+    background: transparent;
+  }
+
+  @media (max-width: 899px) {
+    .module-actions {
+      display: contents;
+    }
+
+    .module-btn {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 599px) {
+    .module-info h4 {
+      width: calc(100% + 34px);
+      margin-inline: -17px;
+    }
+  }
+
+  .weekly-table thead {
+    display: none;
+  }
+
+  .weekly-table tbody {
+    display: grid;
+    gap: var(--space-16);
+  }
+
+  .weekly-table tbody tr {
+    display: block;
+    overflow: hidden;
+    border: var(--border);
+    border-radius: 12px;
+    background-color: var(--white);
+  }
+
+  .weekly-table tbody th,
+  .weekly-table tbody td {
+    display: grid;
+    grid-template-columns: minmax(92px, 0.7fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-8);
+    padding: 12px 14px;
+    border-right: 0;
+  }
+
+  .weekly-table tbody th {
+    display: block;
+    background-color: var(--mint);
+  }
+
+  .weekly-table tbody td::before {
+    content: attr(data-label);
+    font-weight: 700;
+  }
+
+  .weekly-table tbody tr:last-child > * {
+    border-bottom: 1px solid var(--ink);
+  }
+
+  .weekly-table tbody tr > :last-child {
+    border-bottom: 0;
   }
 }
