@@ -33,6 +33,8 @@ relative paths to `styles.css` and `media/`. Check that external college
 resource links are shared with the intended audience. After deployment, test
 the video and audio using the college server.
 
+Live site: <https://fullstack-student.bicnepal.edu.np/~np02cs4a250103/workshops/week1/>
+
 ## Main files
 
 - `index.html` — page content and media references.
