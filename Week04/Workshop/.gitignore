@@ -1,0 +1,11 @@
+Design.md
+*.pptx
+*.docx
+*.mov
+*.wav
+raw/
+
+config.php
+uploads/*
+!uploads/index.html
+db-test.php
